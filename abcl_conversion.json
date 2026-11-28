@@ -1,0 +1,9 @@
+{
+  "sense": [
+    {
+      "comment": "Whole 20-byte payload as hex; bit-level decoding is done by att_client.py (protocol still has TBDs)",
+      "asset": "payload",
+      "value": {"byte": 0, "bytelength": 20, "type": "hexstring"}
+    }
+  ]
+}

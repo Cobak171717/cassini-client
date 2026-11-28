@@ -1,0 +1,8 @@
+[
+  {
+    "name": "payload",
+    "is": "sensor",
+    "title": "Kineis payload (hex, 20 bytes)",
+    "profile": {"type": "string"}
+  }
+]
